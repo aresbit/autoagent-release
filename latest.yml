@@ -1,0 +1,8 @@
+version: 0.6.0
+files:
+  - url: AutoAgent-Setup-0.6.0.exe
+    sha512: JmZQF8PMyHJzmNjIuvYA8G6g/PGL3zgj291ZaLdJikm8a/BSKKfuAxOTRuUX2jbCacRtvDS/5tXufWyfMP5sTg==
+    size: 139939790
+path: AutoAgent-Setup-0.6.0.exe
+sha512: JmZQF8PMyHJzmNjIuvYA8G6g/PGL3zgj291ZaLdJikm8a/BSKKfuAxOTRuUX2jbCacRtvDS/5tXufWyfMP5sTg==
+releaseDate: '2026-05-01T01:38:00.233Z'
